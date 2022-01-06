@@ -9,7 +9,7 @@
 [[NB]Python-MyFunctions.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-MyFunctions.ipynb) | 自作関数
 [[NB]Python-Operators.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-Operators.ipynb) | 演算
 [[NB]Python-String_manipulation.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-String_manipulation.ipynb) | 文字列操作
-[NB]Python-print_HTML_comment.ipynb | print関数、コメントアウトの方法
+[[NB]Python-print_HTML_comment.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-print_HTML_comment.ipynb) | print関数、コメントアウトの方法
 [NB]Python-random.ipynb | randomモジュールと関数の使い方
 [NB]Python-エラーの館.ipynb | エラーで手間取った事例
 [NB]Python_datetime.ipynb | 日付と時刻

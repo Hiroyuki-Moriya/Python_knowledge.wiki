@@ -5,13 +5,13 @@
 |:---|:---|
 [NB]Python-Branch&Loop.ipynb | 分岐とループ
 [NB]Python-Built-in_Functions.ipynb | 組み込み関数
-[NB]Python-File.ipynb
-[NB]Python-Input&2dimensional_Llist.ipynb
-[NB]Python-List_Tuple_Dic.ipynb
-[NB]Python-MyFunctions.ipynb
-[NB]Python-Operators.ipynb
-[NB]Python-String_manipulation.ipynb
-[NB]Python-print_HTML_comment.ipynb
-[NB]Python-random.ipynb
-[NB]Python-エラーの館.ipynb
-[NB]Python_datetime.ipynb
+[NB]Python-File.ipynb | ファイル入出力
+[NB]Python-Input&2dimensional_Llist.ipynb | コンソール入力と二次元配列
+[NB]Python-List_Tuple_Dic.ipynb | リスト、タプル、辞書構造
+[NB]Python-MyFunctions.ipynb | 自作関数
+[NB]Python-Operators.ipynb | 演算
+[NB]Python-String_manipulation.ipynb | 文字列操作
+[NB]Python-print_HTML_comment.ipynb | print関数、コメントアウトの方法
+[NB]Python-random.ipynb | 乱数
+[NB]Python-エラーの館.ipynb | エラーで手間取った事例
+[NB]Python_datetime.ipynb | 日付と時刻

@@ -3,7 +3,7 @@
 |:---|:---|
 [[NB]Python-Branch&Loop.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-Branch%26Loop.ipynb) | 分岐とループ
 [[NB]Python-Built-in_Functions.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-Built-in_Functions.ipynb) | 組み込み関数
-[[NB]Python-File.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-File.ipynb) | ファイル入出力
+[[NB]Python-File.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-File.ipynb) | ファイル操作
 [[NB]Python-Input&2dimensional_Llist.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-Input%262dimensional_Llist.ipynb) | コンソール入力と二次元配列
 [[NB]Python-List_Tuple_Dic.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-List_Tuple_Dic.ipynb) | リスト、タプル、辞書構造
 [[NB]Python-MyFunctions.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-MyFunctions.ipynb) | 自作関数

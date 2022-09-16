@@ -10,6 +10,7 @@
 [[NB]Python-Operators.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-Operators.ipynb) | 演算子(代数,ビット,代入,比較,条件,文字列)
 [[NB]Python-String_manipulation.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-String_manipulation.ipynb) | 文字列操作
 [[NB]Python-print_HTML_comment.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-print_HTML_comment.ipynb) | print関数とHTML出力,コメントアウト記法
-[[NB]Python-random.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-random.ipynb) | randomモジュールと関数の使い方
+[[NB]Python-random.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-random.ipynb) | randomモジュールと関数の使い方(numpy編)
+[[NB]Python-random.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython-random.ipynb) | randomモジュールと関数の使い方(random編)
 [[NB]Python_datetime.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/%5BNB%5DPython_datetime.ipynb) | 日付と時刻
 [[NB]Python-エラーの館.ipynb](https://github.com/Hiroyuki-Moriya/Python_knowledge/blob/main/[NB]Python-エラーの館.ipynb) | 基本的なエラーとその原因の確認方法
